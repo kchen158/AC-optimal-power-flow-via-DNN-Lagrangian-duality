@@ -1,1 +1,2 @@
 The model is proposed in the paper: Unsupervised deep learning for AC optimal power flow via Lagrangian duality. https://arxiv.org/abs/2212.03977
+Portions of this code are adapted from DC3: https://github.com/locuslab/DC3/blob/main/method.py Original code licensed under the Apache License, Version 2.0.
